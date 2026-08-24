@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Оригинальный инпут -->
+    <div class="form-control">
+        <input type="text" id="email" class="input validated">
+    </div>
+
+    <!-- Виджет сообщений -->
+    <div class="messages-container">
+        <h2 class="messages-title">Incoming Messages</h2>
+        <table class="messages-table">
+            <thead>
+                <tr>
+                    <th style="width: 30%">From</th>
+                    <th style="width: 45%">Subject</th>
+                    <th style="width: 25%">Received</th>
+                </tr>
+            </thead>
+            <tbody id="messages-list">
+                <!-- Сообщения будут добавляться динамически сверху -->
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>

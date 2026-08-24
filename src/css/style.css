@@ -1,0 +1,83 @@
+.input {
+  display: inline-block;
+  padding: .375rem .75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #495057;
+  border: 1px solid #ced4da;
+  border-radius: .25rem;
+  outline: none;
+}
+
+.input.valid {
+  border: 1px solid green;
+}
+
+.input.error {
+  border: 1px solid red;
+}
+
+.btn {
+  display: inline-block;
+  text-align: center;
+  vertical-align: middle;
+  user-select: none;
+  padding: .375rem .75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border-radius: .25rem;
+  border: 1px solid #ced4da;
+}
+
+.form-control {
+  position: relative;
+  margin-bottom: 5px;
+}
+
+/* --- СТИЛИ ДЛЯ ВИДЖЕТА СООБЩЕНИЙ --- */
+.messages-container {
+  max-width: 600px;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.messages-title {
+  font-size: 1.25rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.messages-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.messages-table th {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  padding: 10px;
+  font-weight: bold;
+  text-align: left;
+  color: #495057;
+}
+
+.messages-table td {
+  border: 1px solid #dee2e6;
+  padding: 10px;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+/* Выделение email серым цветом */
+.msg-from {
+  color: #6c757d;
+}
+
+/* Обрезка слишком длинной темы */
+.msg-subject {
+  max-width: 250px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
